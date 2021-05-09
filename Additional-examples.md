@@ -1,5 +1,14 @@
 A few examples for common scenarios.
 
+- [Disable the script](#disable-the-script)
+- [Environment variables](#environment-variables)
+- [Multiple projects](#multiple-projects)
+- [Copy the output file to the existing directory](#copy-the-output-file-to-the-existing-directory)
+- [Copy multiple files to use with Remote Debugger](#copy-multiple-files-to-use-with-remote-debugger)
+- [Restart IIS on a remote machine](#restart-iis-on-a-remote-machine)
+- [Update GAC on a remote machine](#update-gac-on-a-remote-machine)
+- [DTE](#dte)
+
 ### Disable the script
 
 To disable the script just add [return](https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_return) at the very first line.
