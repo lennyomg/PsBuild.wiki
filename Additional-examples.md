@@ -1,6 +1,3 @@
-
-# Additional examples
-
 A few examples for common scenarios.
 
 ### Disable the script
