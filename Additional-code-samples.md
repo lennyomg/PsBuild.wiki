@@ -1,4 +1,4 @@
-A few examples for common scenarios.
+A few code samples for common scenarios.
 
 - [Disable the script](#disable-the-script)
 - [Environment variables](#environment-variables)
